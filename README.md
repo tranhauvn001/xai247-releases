@@ -4,17 +4,18 @@ File cài đặt chính thức các ứng dụng của [XAI247](https://xai247.x
 
 > Cần tài khoản XAI247 để dùng app (đăng nhập bằng trình duyệt hoặc API key). Tải và hướng dẫn chi tiết: https://xai247.xyz/dashboard/apps
 
-## XAI247 Desktop — 0.2.2-rc.2.11
+## XAI247 Desktop — 0.3.0-rc.2.2
 
 App desktop trợ lý lập trình AI. Mở app → **Đăng nhập bằng trình duyệt**.
 
-Release: [`dsh-0.2.2-rc.2.11`](https://github.com/tranhauvn001/xai247-releases/releases/tag/dsh-0.2.2-rc.2.11)
+Release: [`dsh-0.3.0-rc.2.2`](https://github.com/tranhauvn001/xai247-releases/releases/tag/dsh-0.3.0-rc.2.2)
 
 | Nền tảng | File | Kích thước | SHA-256 |
 |---|---|---|---|
-| Windows x64 | [XAI247-Desktop-Setup-0.2.2-rc.2.11-win-x64.exe](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.2.2-rc.2.11/XAI247-Desktop-Setup-0.2.2-rc.2.11-win-x64.exe) | 301 MB | `f7666dbf8b5a8b101c0a4026f10c064b0f9bc2f5181c6bcd0d9a67dc97798f8e` |
-| macOS Apple Silicon | [XAI247-Desktop-Setup-0.2.2-rc.2.11-mac-arm64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.2.2-rc.2.11/XAI247-Desktop-Setup-0.2.2-rc.2.11-mac-arm64.dmg) | 277 MB | `48821468cdcd27e162e29a170045baad7f44d002da601397b61e3f51cee1edac` |
-| macOS Intel | [XAI247-Desktop-Setup-0.2.2-rc.2.11-mac-x64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.2.2-rc.2.11/XAI247-Desktop-Setup-0.2.2-rc.2.11-mac-x64.dmg) | 298 MB | `d31050fd5f9be2748d8b6149947eb6f371c9d9ba13a406c371f2428ddb4fe9a4` |
+| Windows x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.2-win-x64.exe](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-win-x64.exe) | 314.1 MiB | `a895e776d3b38d0d0faeab028dbde7eb0b636530f1dba6821187feda0fccdeed` |
+| macOS Apple Silicon | [XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-arm64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-arm64.dmg) | 288.8 MiB | `7fe4fca9ef526b7af383ab5583cacd910afa68cdcd7bf4930a0791ba26da0dfe` |
+| macOS Intel | [XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-x64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-x64.dmg) | 310.3 MiB | `5606e8d11118c2c8992958f122216a057e2e8d105c4c3fd2a7db8cfde9d52c46` |
+| Linux x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.2-linux-x86_64.AppImage](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-linux-x86_64.AppImage) | 407.3 MiB | `4adbd648ad71572e79d2bf4708ba3120a70e1c8692a68b21070b4051ccea0533` |
 
 ## XAI247 Switch — 1.0.23
 
