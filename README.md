@@ -47,19 +47,19 @@ Release: [`cli-0.1.7`](https://github.com/tranhauvn001/xai247-releases/releases/
 | Windows x64 | [xai247-0.1.7-win32-x64.zip](https://github.com/tranhauvn001/xai247-releases/releases/download/cli-0.1.7/xai247-0.1.7-win32-x64.zip) | 117 MB | `0ac3026264503bd8897e4fe87e9d6e14213159693cebd45ae37fdf21ad4f567a` |
 | Windows ARM64 | [xai247-0.1.7-win32-arm64.zip](https://github.com/tranhauvn001/xai247-releases/releases/download/cli-0.1.7/xai247-0.1.7-win32-arm64.zip) | 111 MB | `e80f9bbe363c114bacc9c9c4129c25a3486ec80e223a6b78e966dfb23194755a` |
 
-## XAI247 Code (extension VS Code) — 0.1.13
+## XAI247 Code (extension VS Code) — 0.1.14
 
 Cài trên VS Code Marketplace: [xai247.xai247-code](https://marketplace.visualstudio.com/items?itemName=xai247.xai247-code), hoặc tải `.vsix` rồi **Extensions → … → Install from VSIX…**
 
-Release: [`ext-0.1.13`](https://github.com/tranhauvn001/xai247-releases/releases/tag/ext-0.1.13)
+Release: [`ext-0.1.14`](https://github.com/tranhauvn001/xai247-releases/releases/tag/ext-0.1.14)
 
 | Nền tảng | File | Kích thước | SHA-256 |
 |---|---|---|---|
-| Windows x64 | [kilo-vscode-win32-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.13/kilo-vscode-win32-x64.vsix) | 181 MB | `d4f9a1e6fb02b5cc60bf40a088262f9656c5721febef7369da194ef2af6d98d0` |
-| Linux x64 | [kilo-vscode-linux-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.13/kilo-vscode-linux-x64.vsix) | 179 MB | `641215974cb01c6d1d5ee1b43cf472b134ea2513d98f1c4177c513db90c6360d` |
-| Linux ARM64 | [kilo-vscode-linux-arm64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.13/kilo-vscode-linux-arm64.vsix) | 173 MB | `12b3a893ae41726b2b4b6313f1c2cc5a6eaddfa99757493ce89c71819d34b0a7` |
-| macOS Apple Silicon | [kilo-vscode-darwin-arm64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.13/kilo-vscode-darwin-arm64.vsix) | 163 MB | `29587df7bcdc838368a0462b35b9fcfd93a43f08b601a598a814b2e49c06ce98` |
-| macOS Intel | [kilo-vscode-darwin-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.13/kilo-vscode-darwin-x64.vsix) | 169 MB | `61ca1b15ca3af257a831fb236308cb084260c2698b83e875598ce2130178f278` |
+| Windows x64 | [kilo-vscode-win32-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.14/kilo-vscode-win32-x64.vsix) | 181.2 MiB | `40356bc59d1038f0c35dd039930684b4ec917543322d132216b6f4a0428fc5ba` |
+| Linux x64 | [kilo-vscode-linux-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.14/kilo-vscode-linux-x64.vsix) | 179.1 MiB | `8bcbbba6d4de388b5e975ec551e6b055a135b0bb2f786d551c83189d85c8f1a4` |
+| Linux ARM64 | [kilo-vscode-linux-arm64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.14/kilo-vscode-linux-arm64.vsix) | 172.5 MiB | `c276f65ef7f3991068e1935cc7aaee0be799d1800530314f3c93ee55be2958c0` |
+| macOS Apple Silicon | [kilo-vscode-darwin-arm64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.14/kilo-vscode-darwin-arm64.vsix) | 162.9 MiB | `5bc72ac42f0b38d1a2c1703b1ffedbe95ee4b6e103fb1eb836d481123d49d708` |
+| macOS Intel | [kilo-vscode-darwin-x64.vsix](https://github.com/tranhauvn001/xai247-releases/releases/download/ext-0.1.14/kilo-vscode-darwin-x64.vsix) | 169.2 MiB | `89e59ee5caa7df0b78ff06d4654204b4513dfa3b9aae0dd762f8fa63c856d2af` |
 
 ## Kiểm tra file tải về
 
