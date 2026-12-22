@@ -4,18 +4,18 @@ File cài đặt chính thức các ứng dụng của [XAI247](https://xai247.x
 
 > Cần tài khoản XAI247 để dùng app (đăng nhập bằng trình duyệt hoặc API key). Tải và hướng dẫn chi tiết: https://xai247.xyz/dashboard/apps
 
-## XAI247 Desktop — 0.3.0-rc.2.2
+## XAI247 Desktop
 
 App desktop trợ lý lập trình AI. Mở app → **Đăng nhập bằng trình duyệt**.
 
-Release: [`dsh-0.3.0-rc.2.2`](https://github.com/tranhauvn001/xai247-releases/releases/tag/dsh-0.3.0-rc.2.2)
+Windows và Linux dùng [`0.3.0-rc.2.3`](https://github.com/tranhauvn001/xai247-releases/releases/tag/dsh-0.3.0-rc.2.3). macOS dùng [`0.3.0-rc.2.2`](https://github.com/tranhauvn001/xai247-releases/releases/tag/dsh-0.3.0-rc.2.2).
 
 | Nền tảng | File | Kích thước | SHA-256 |
 |---|---|---|---|
-| Windows x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.2-win-x64.exe](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-win-x64.exe) | 314.1 MiB | `a895e776d3b38d0d0faeab028dbde7eb0b636530f1dba6821187feda0fccdeed` |
+| Windows x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.3-win-x64.exe](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.3/XAI247-Desktop-Setup-0.3.0-rc.2.3-win-x64.exe) | 314.1 MiB | `6d1e8a8bb24c87824f83d7836aaf951b421724beeb0d0e7013490e607e429c83` |
 | macOS Apple Silicon | [XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-arm64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-arm64.dmg) | 288.8 MiB | `7fe4fca9ef526b7af383ab5583cacd910afa68cdcd7bf4930a0791ba26da0dfe` |
 | macOS Intel | [XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-x64.dmg](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-mac-x64.dmg) | 310.3 MiB | `5606e8d11118c2c8992958f122216a057e2e8d105c4c3fd2a7db8cfde9d52c46` |
-| Linux x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.2-linux-x86_64.AppImage](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.2/XAI247-Desktop-Setup-0.3.0-rc.2.2-linux-x86_64.AppImage) | 407.3 MiB | `4adbd648ad71572e79d2bf4708ba3120a70e1c8692a68b21070b4051ccea0533` |
+| Linux x64 | [XAI247-Desktop-Setup-0.3.0-rc.2.3-linux-x86_64.AppImage](https://github.com/tranhauvn001/xai247-releases/releases/download/dsh-0.3.0-rc.2.3/XAI247-Desktop-Setup-0.3.0-rc.2.3-linux-x86_64.AppImage) | 407.3 MiB | `907af708b3b962db7c17fbdb026cfaef322929e0a0068a5aff6314d680be9507` |
 
 ## XAI247 Switch — 1.0.23
 
